@@ -34,3 +34,7 @@ Visuals include yearly shot volume against accuracy, conversion by distance band
 ## Tools
 
 Power BI (Power Query, DAX), SQL, Snowflake, Microsoft Excel
+
+## Author
+
+Built by **Colin Ekedigwe**: [LinkedIn](https://linkedin.com/in/colin-ekedigwe) · [GitHub](https://github.com/ekecolin)
